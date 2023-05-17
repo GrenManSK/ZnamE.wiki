@@ -1,8 +1,8 @@
 
 ## Main functions
 
-- [waifu](#waifu|neko) | neko
-- VOICEVOX
+- [waifu](#waifu--neko) | [neko](#waifu--neko)
+- [VOICEVOX](VOICEVOX)
 - login
 - music
 
