@@ -1,5 +1,3 @@
-## Installation
-
 Firstly use the following command `pip install -r requirements.txt`
 
 If in requirements.txt are some missing dependencies program will automatically install them
