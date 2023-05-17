@@ -35,4 +35,4 @@ Using [textractor](https://github.com/Artikash/Textractor) for translate functio
 
 ## Important notice
 
-### Works only on Windows
+**Works only on Windows**
