@@ -1,0 +1,1 @@
+Code to this repository is [ZnámE](https://github.com/GrenManSK/ZnamE)
