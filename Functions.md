@@ -2,7 +2,7 @@
 ## Main functions
 
 - [waifu](#waifu--neko) | [neko](#waifu--neko)
-- [VOICEVOX](VOICEVOX)
+- [VOICEVOX](#voicevox)
 - login
 - music
 
