@@ -3,8 +3,8 @@
 
 - [waifu](#waifu--neko) | [neko](#waifu--neko)
 - [VOICEVOX](#voicevox)
-- login
-- music
+- [login](#music)
+- [music](#music)
 
 
 
